@@ -1,1 +1,1 @@
-print("vsem pizda")
+print("vaaasem pizda")
